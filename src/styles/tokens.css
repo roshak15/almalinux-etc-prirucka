@@ -1,0 +1,155 @@
+/* ==========================================================================
+   AlmaLinux /etc & Správa systému — Editorial Enterprise Manual Design Tokens
+   Themes: Light Paper (default) & Dark Charcoal (zero purple, zero neon glow)
+   ========================================================================== */
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Typography */
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.5rem;      /* 24px */
+  --text-3xl: 2rem;        /* 32px */
+  --text-code: 0.84375rem; /* 13.5px */
+  --text-code-sm: 0.8125rem;
+
+  /* Measure & Spacing */
+  --prose-max: 68ch;
+  --space-1: 0.25rem;
+  --space-1-5: 0.375rem;
+  --space-2: 0.5rem;
+  --space-2-5: 0.625rem;
+  --space-3: 0.75rem;
+  --space-3-5: 0.875rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* Sharp Technical Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-bottom-nav: 30;
+  --z-backdrop: 40;
+  --z-drawer: 50;
+  --z-modal: 60;
+
+  /* Surfaces (Paper Manual) */
+  --bg-canvas: #F7F6F2;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #EFECE6;
+  --bg-code: #FAF9F6;
+  --bg-hover: #F2F0EA;
+
+  /* Ink & Borders */
+  --text-primary: #14181F;
+  --text-secondary: #4E5663;
+  --text-comment: #596270;
+  --border-subtle: #D8D5CD;
+  --border-strong: #B8B3A8;
+  --border-control: #858075; /* >= 3.64:1 WCAG 1.4.11 UI border */
+
+  /* Official AlmaLinux Primary Accent */
+  --accent-primary: #0F4C81;
+  --accent-primary-fg: #0F4C81;
+  --accent-primary-tint: #EBF2F8;
+  --accent-primary-border: #8FB4D4;
+  --accent-solid-bg: #0F4C81;
+  --accent-solid-hover: #0B3A63; /* 11.67:1 with #FFFFFF */
+  --accent-solid-fg: #FFFFFF;
+
+  /* Functional Accents (WCAG AA foregrounds on surfaces & tints) */
+  --accent-amber: #B45309;
+  --accent-amber-fg: #92400E;
+  --accent-amber-tint: #FEF6E7;
+  --accent-amber-border: #D99B4E;
+
+  --accent-emerald: #15803D;
+  --accent-emerald-fg: #146C35;
+  --accent-emerald-tint: #ECF7F0;
+  --accent-emerald-border: #68B884;
+
+  --accent-crimson: #B91C1C;
+  --accent-crimson-fg: #B91C1C;
+  --accent-crimson-tint: #FDF0F0;
+  --accent-crimson-border: #DF8888;
+
+  --accent-teal: #0F766E;
+  --accent-teal-fg: #115E59;
+  --accent-teal-tint: #EAF6F5;
+  --accent-teal-border: #6FB5AF;
+
+  /* Neutral Scrim Shadows (no colored glow) */
+  --backdrop-scrim: rgba(20, 24, 31, 0.48);
+  --shadow-drawer: 4px 0 24px rgba(20, 24, 31, 0.14);
+  --shadow-dialog: 0 18px 48px rgba(20, 24, 31, 0.22);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surfaces (Charcoal Console — strictly zero purple) */
+  --bg-canvas: #111417;
+  --bg-surface: #171B20;
+  --bg-surface-alt: #1E232A;
+  --bg-code: #14181D;
+  --bg-hover: #212730;
+
+  /* Ink & Borders */
+  --text-primary: #ECEEF1;
+  --text-secondary: #9AA3AE;
+  --text-comment: #8A94A1;
+  --border-subtle: #2A313A;
+  --border-strong: #3B4450;
+  --border-control: #687382; /* >= 3.12:1 across --bg-surface/--bg-surface-alt/--bg-hover (WCAG 1.4.11) */
+
+  /* Official AlmaLinux Primary Accent (Dark) */
+  --accent-primary: #3898EC;
+  --accent-primary-fg: #60AEF5; /* 5.45:1+ even on 14% tint over #1E232A */
+  --accent-primary-tint: rgba(56, 152, 236, 0.14);
+  --accent-primary-border: rgba(56, 152, 236, 0.45);
+  --accent-solid-bg: #1962A5; /* 6.30:1 with #FFFFFF */
+  --accent-solid-hover: #14508A; /* 8.25:1 with #FFFFFF */
+  --accent-solid-fg: #FFFFFF;
+
+  /* Functional Accents (Dark) */
+  --accent-amber: #F59E0B;
+  --accent-amber-fg: #FBBF24;
+  --accent-amber-tint: rgba(245, 158, 11, 0.14);
+  --accent-amber-border: rgba(245, 158, 11, 0.45);
+
+  --accent-emerald: #22C55E;
+  --accent-emerald-fg: #4ADE80;
+  --accent-emerald-tint: rgba(34, 197, 94, 0.14);
+  --accent-emerald-border: rgba(34, 197, 94, 0.45);
+
+  --accent-crimson: #EF4444;
+  --accent-crimson-fg: #F87171; /* 5.44:1 on 14% tint / #171B20 */
+  --accent-crimson-tint: rgba(239, 68, 68, 0.14);
+  --accent-crimson-border: rgba(239, 68, 68, 0.48);
+
+  --accent-teal: #2DD4BF;
+  --accent-teal-fg: #2DD4BF;
+  --accent-teal-tint: rgba(45, 212, 191, 0.14);
+  --accent-teal-border: rgba(45, 212, 191, 0.45);
+
+  /* Neutral Scrim Shadows */
+  --backdrop-scrim: rgba(9, 11, 14, 0.72);
+  --shadow-drawer: 4px 0 28px rgba(0, 0, 0, 0.45);
+  --shadow-dialog: 0 20px 56px rgba(0, 0, 0, 0.6);
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AlmaLinux /etc &amp; Správa systému — Interaktivní příručka</title>
+    <meta
+      name="description"
+      content="Interaktivní česká příručka konfigurace síťových služeb v /etc a správy systému AlmaLinux 9 a 10 (httpd, nginx, vsftpd, SFTP, TLS/CA, dnsmasq, Samba, OpenSSH, Cockpit, systemd, LVM, firewalld, SELinux)."
+    />
+    <script>
+      (function () {
+        var key = 'almalinux-etc-theme';
+        var theme = 'light';
+        try {
+          var saved = window.localStorage.getItem(key);
+          if (saved === 'light' || saved === 'dark') {
+            theme = saved;
+          } else if (
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+          ) {
+            theme = 'dark';
+          }
+        } catch (_err) {
+          /* Ignore storage restrictions in sandboxed/private contexts */
+        }
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
